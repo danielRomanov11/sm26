@@ -1,0 +1,30 @@
+{
+  "NationData": [
+    {
+      "ID": 200,
+      "Name": "Russia",
+      "Continent": "Europe",
+      "IsActive": true
+    }
+  ],
+  "LeagueData": [
+    {
+      "ID": 201,
+      "Name": "Russian Premier League",
+      "ImageURL": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Russian_Premier_League_logo.svg/512px-Russian_Premier_League_logo.svg.png",
+      "Region": "Europe",
+      "IsActive": true,
+      "EligibleForEurope": true
+    }
+  ],
+  "PlayerData": [
+    {
+      "ID": 90001,
+      "Forename": "Daniel",
+      "Surname": "Romanov",
+      "ImageURL": "https://images.its.fsu.edu/fsucardimages/small/00001S5MFK8.JPG",
+      "ClubID": 265,
+      "NationID": 200
+    }
+  ]
+}
